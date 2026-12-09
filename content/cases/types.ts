@@ -7,7 +7,7 @@ export type CaseImage = {
   caption: string;
 };
 
-export type IllustrationKind = "lead-panel" | "matica-app";
+export type IllustrationKind = "lead-panel" | "matica-app" | "vaddar-comex";
 
 export type CaseStudy = {
   slug: string;
