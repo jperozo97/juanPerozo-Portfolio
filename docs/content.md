@@ -85,8 +85,9 @@ Source: Juan's doc "Vaddar — Caso de estudio para portfolio" (December 9, 2026
 
 - Redesign of Fedes Consultora's multi-tenant business SaaS before its launch: 15 modules, navigation and landing, one design system (v1.2), an AI assistant built with Claude, and implementation guides. Juan was design lead, October to December 2026.
 - Not launched: only scope numbers (15 modules, 2 months, 18 milestones to 6 phases, 51 Tasks screens, 25-step tour). Never usage, sales or user counts.
-- Until Fedes confirms: no names of client companies or team members; screenshots with sample data only, and "before" screens only with permission and without client data.
-- Screenshots and clips come from Juan (see the capture guide in his doc); captions in brackets mark where each one goes.
+- Fedes allows showing the project. Until Juan confirms which names can appear, real client companies and team members are replaced in every capture (for example Andina Import, Norte Industrial, Grupo Delta, Pablo Sosa, Martín Ruiz); everything shown is sample data.
+- Clips (with poster frames) live in `public/videos/vaddar/`: Dashboard views as cover, assistant draft task, chat message to task, and an import file moving from Shipping to Customs. Stills live in `public/images/vaddar/`: owner Dashboard, Tasks Kanban, New task, import board, import file waiting on someone, two client profiles. All captured from the navigable prototypes at 1440×900 inside a browser frame.
+- No "before" screens and no design system sheet yet: add them only with permission and without client data.
 
 ## Work list
 - Vaddar (2026)
