@@ -1,11 +1,12 @@
 import type { Locale } from "../i18n";
 import { fedesLeadPanel } from "./fedes-lead-panel";
 import { maticaEstudio } from "./matica-estudio";
+import { vaddar } from "./vaddar";
 import type { CaseStudy } from "./types";
 
 // Order here is the order on /work. Add a case by creating a file (with both
 // languages) and listing it here.
-const all = [fedesLeadPanel, maticaEstudio];
+const all = [vaddar, fedesLeadPanel, maticaEstudio];
 
 export function getCases(locale: Locale): CaseStudy[] {
   return all.map((c) => c[locale]);

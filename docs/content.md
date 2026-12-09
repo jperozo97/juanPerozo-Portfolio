@@ -78,6 +78,18 @@ Source: Juan's doc "Matica Estudio — caso de estudio" (October 2026). The full
 - No results yet (too new). Do not publish the revenue goal or the plan prices. Clips (sample data) with poster frames live in `public/videos/matica/` (landing hero, client list as cover, request assistant, approve, admin "Today", request board).
 - Linked quietly from the footer and Contact; Matica's landing links back to the portfolio.
 
+## Case study 3: Vaddar
+Slug: `vaddar`
+
+Source: Juan's doc "Vaddar — Caso de estudio para portfolio" (December 9, 2026). The full copy, in English and Spanish, lives in `content/cases/vaddar.ts`.
+
+- Redesign of Fedes Consultora's multi-tenant business SaaS before its launch: 15 modules, navigation and landing, one design system (v1.2), an AI assistant built with Claude, and implementation guides. Juan was design lead, October to December 2026.
+- Not launched: only scope numbers (15 modules, 2 months, 18 milestones to 6 phases, 51 Tasks screens, 25-step tour). Never usage, sales or user counts.
+- Fedes allows showing the project. Until Juan confirms which names can appear, real client companies and team members are replaced in every capture (for example Andina Import, Norte Industrial, Grupo Delta, Pablo Sosa, Martín Ruiz); everything shown is sample data.
+- Clips (with poster frames) live in `public/videos/vaddar/`: Dashboard views as cover, assistant draft task, chat message to task, and an import file moving from Shipping to Customs. Stills live in `public/images/vaddar/`: owner Dashboard, Tasks Kanban, New task, import board, import file waiting on someone, two client profiles. All captured from the navigable prototypes at 1440×900 inside a browser frame.
+- No "before" screens and no design system sheet yet: add them only with permission and without client data.
+
 ## Work list
+- Vaddar (2026)
 - Fedes lead panel (2025)
 - Matica Estudio (2026)
